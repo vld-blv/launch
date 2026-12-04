@@ -280,9 +280,17 @@ em {
   letter-spacing: -1.5px;
   text-decoration: none;
 }
-.wordmark span {
+.wordmark-lockup {
+  display: inline-block;
+  line-height: 1;
+}
+.wordmark-mark {
   color: var(--blue);
-  margin-left: 1px;
+  display: inline-block;
+  width: 1ex;
+  height: 1ex;
+  margin-left: 0.2em;
+  vertical-align: baseline;
 }
 .header-back {
   display: none;
