@@ -742,7 +742,7 @@ html.js body.in-case #home {
   font-size: clamp(26px, 7vw, 36px);
   font-weight: 700;
   line-height: 1.15;
-  letter-spacing: -0.025em;
+  letter-spacing: 2px;
 }
 .result-amount {
   display: inline-block;
