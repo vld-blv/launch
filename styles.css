@@ -723,22 +723,53 @@ html.js body.in-case #home {
   font-weight: 600;
   line-height: 1.5;
 }
-.result-list dd small {
-  display: block;
-  margin-top: 3px;
+.result-primary {
+  padding: 22px 0;
+  border-bottom: 1px solid var(--ink);
+}
+.result-revenue dt,
+.result-caption {
   color: var(--muted);
+  font-family: var(--mono);
   font-size: 11px;
   font-weight: 400;
+  line-height: 1.5;
+  text-transform: uppercase;
 }
-.result-list .result-total {
-  grid-template-columns: minmax(0, 1fr);
-}
-.result-list .result-total dd {
+.result-revenue dd {
+  margin-top: 12px;
   font-family: var(--display);
-  font-size: 27px;
+  font-size: clamp(26px, 7vw, 36px);
   font-weight: 700;
+  line-height: 1.15;
   letter-spacing: -0.025em;
-  text-align: left;
+}
+.result-amount {
+  display: inline-block;
+  padding-bottom: 6px;
+  border-bottom: 3px solid var(--blue);
+  white-space: nowrap;
+}
+.result-paid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 14px;
+  margin-top: 28px;
+}
+.result-paid dt {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.result-paid dd {
+  font-family: var(--display);
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.result-caption {
+  margin: 22px 0 6px;
 }
 .chips {
   display: grid;
@@ -1016,13 +1047,6 @@ html.js body.in-case #home {
   .flow .chip {
     font-size: 18px;
   }
-  .result-list .result-total {
-    grid-template-columns: minmax(0, 1fr) auto;
-  }
-  .result-list .result-total dd {
-    text-align: right;
-    font-size: 25px;
-  }
 }
 
 @media (min-width: 960px) {
@@ -1193,18 +1217,14 @@ html.js body.in-case #home {
   .summary-card .gl {
     font-size: 17px;
   }
+  .result-revenue dd {
+    font-size: 28px;
+  }
   .result-list dt {
     font-size: 13px;
   }
   .result-list dd {
     font-size: 14px;
-  }
-  .result-list .result-total {
-    grid-template-columns: minmax(0, 1fr);
-  }
-  .result-list .result-total dd {
-    text-align: left;
-    font-size: 28px;
   }
   .chips {
     grid-template-columns: repeat(2, minmax(0, 1fr));
