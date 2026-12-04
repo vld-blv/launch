@@ -878,6 +878,12 @@ html.js body.in-case #home {
   font-weight: 500;
   text-transform: uppercase;
 }
+.pn .pv {
+  text-align: left;
+}
+.pn .nx {
+  text-align: right;
+}
 .pn a b {
   display: block;
   font-family: var(--display);
@@ -1247,9 +1253,6 @@ html.js body.in-case #home {
   }
   .pn .ph {
     display: block;
-  }
-  .pn .nx {
-    text-align: right;
   }
   .pn a.all {
     grid-column: 1 / -1;
